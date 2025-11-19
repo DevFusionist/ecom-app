@@ -1,2 +1,55 @@
+/* Design tokens for light and dark theme */
+:root {
+  /* Core colors */
+  --ion-background-color: #ffffff;
+  --ion-text-color: #111827;
+
+  /* Primary brand */
+  --primary: #1e88e5;
+  --on-primary: #ffffff;
+
+  /* Surfaces */
+  --surface: #ffffff;
+  --card-bg: #ffffff;
+
+  /* Muted / secondary text */
+  --muted: #6b7280;
+
+  /* Small UI */
+  --badge-bg: rgba(0, 0, 0, 0.7);
+  --bottom-bar-bg: rgba(255, 255, 255, 0.85);
+
+  /* Hero overlay gradient colors (use with linear-gradient) */
+  --overlay-gradient-start: rgba(0, 0, 0, 0.22);
+  --overlay-gradient-end: rgba(0, 0, 0, 0.8);
+
+  /* shadows */
+  --elevation-1: 0 2px 12px rgba(0,0,0,0.08);
+  /* theme icon colors */
+  --theme-icon-color: #111827;
+  --theme-icon-active: #ffd369;
+}
+
+/* Dark theme overrides */
+body.dark {
+  --ion-background-color: #071025; /* deep navy */
+  --ion-text-color: #e6eef6; /* light text */
+
+  --primary: #1e88e5;
+  --on-primary: #ffffff;
+
+  --surface: #071025;
+  --card-bg: #071025;
+
+  --muted: #9aa6b2;
+
+  --badge-bg: rgba(255, 255, 255, 0.12);
+  --bottom-bar-bg: rgba(8, 10, 14, 0.6);
+
+  --overlay-gradient-start: rgba(0, 0, 0, 0.12);
+  --overlay-gradient-end: rgba(0, 0, 0, 0.6);
+
+  --elevation-1: 0 4px 20px rgba(0,0,0,0.5);
+}
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */

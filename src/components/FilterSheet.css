@@ -1,0 +1,49 @@
+/* Makes modal full width & height */
+  
+  /* Blurred backdrop (optional but looks clean) */
+  .filter-fullscreen-modal::part(backdrop) {
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(4px);
+  }
+  
+  .filter-content {
+    padding: 6px 0 20px 0;
+  }
+  
+  .section-label {
+    font-weight: 600;
+    margin-top: 6px;
+    font-size: 14px;
+  }
+  
+  .range-area {
+    padding: 0 18px;
+  }
+  
+  .range-values {
+    text-align: center;
+    margin-top: -8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: var(--ion-color-medium);
+  }
+  
+  .action-buttons {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    border-top: 1px solid var(--ion-color-light);
+    margin-top: 12px;
+  }
+
+  .filter-content ion-range {
+    padding: 0 18px;
+  }
+
+  .filter-content ion-radio::part(container) {
+    border: 2px solid var(--ion-text-color);
+  }
+
+  .filter-content ion-checkbox::part(container) {
+    border: 2px solid var(--ion-text-color);
+  }

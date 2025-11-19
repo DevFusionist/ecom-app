@@ -1,0 +1,30 @@
+@import "./theme/variables.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+html, body {
+  background: var(--ion-background-color);
+  color: var(--ion-text-color);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Make Ionic components inherit our variables as a baseline */
+ion-app, ion-page {
+  background: var(--ion-background-color);
+  color: var(--ion-text-color);
+}
+
+/* Utility classes */
+.muted {
+  color: var(--muted);
+}
+
+

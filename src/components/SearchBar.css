@@ -1,0 +1,9 @@
+.search-box {
+    width: 100%;
+    transition: 0.25s ease;
+  }
+  
+.native-search {
+  --padding-start: 12px;
+}
+  
